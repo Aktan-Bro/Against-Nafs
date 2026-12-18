@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Against Nafs</title>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="img/logo.webp">
+</head>
+<body>
+
+  <img class="fon" src="img/fon.jpg">
+
+  <div class="kartochka">
+
+    <div class="verh">
+      <div class="yazyki">
+        <button class="yazyk" data-yazyk="ru">RU</button>
+        <button class="yazyk" data-yazyk="en">EN</button>
+      </div>
+      <p class="ssylka" id="ssylka">2:152</p>
+      <div class="deystviya">
+        <button class="znachok malenkiy" id="knopkaKopiya">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="9" y="9" width="12" height="12" rx="2"/>
+            <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/>
+          </svg>
+        </button>
+        <button class="znachok malenkiy serdce" id="knopkaSerdce">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="okno">
+      <p class="tekst" id="tekst">«Поминайте Меня, и Я буду помнить о вас».</p>
+    </div>
+
+    <hr>
+
+    <div class="niz">
+      <button class="znachok" id="knopkaPoisk">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="7"/>
+          <path d="M21 21l-4.3-4.3"/>
+        </svg>
+      </button>
+
+      <p class="arab" id="arab">فَاذْكُرُونِي أَذْكُرْكُمْ</p>
+
+      <button class="znachok kubik" id="kubik">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="3" y="3" width="18" height="18" rx="4"/>
+          <circle cx="8" cy="8" r="1.3" fill="currentColor"/>
+          <circle cx="16" cy="8" r="1.3" fill="currentColor"/>
+          <circle cx="12" cy="12" r="1.3" fill="currentColor"/>
+          <circle cx="8" cy="16" r="1.3" fill="currentColor"/>
+          <circle cx="16" cy="16" r="1.3" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="panel" id="panel" hidden>
+
+      <div class="vkladki">
+        <button data-vkladka="vPoisk" data-slovo="poisk"></button>
+        <button data-vkladka="vDua" data-slovo="dua"></button>
+        <button data-vkladka="vIzbrannoe" data-slovo="izbrannoe"></button>
+      </div>
+
+      <div class="vkladka" id="vPoisk">
+        <form class="forma" id="forma">
+          <input id="pole" type="text" autocomplete="off">
+          <button type="submit" data-slovo="iskat"></button>
+        </form>
+        <ul class="elementy" id="rezultaty"></ul>
+      </div>
+
+      <div class="vkladka" id="vDua" hidden>
+        <ul class="elementy" id="duaSpisok"></ul>
+      </div>
+
+      <div class="vkladka" id="vIzbrannoe" hidden>
+        <ul class="elementy" id="izbrannoeSpisok"></ul>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
